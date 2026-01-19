@@ -1,0 +1,76 @@
+@import url("https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body,
+html {
+  font-family: roboto;
+}
+.MainContainer {
+  min-height: 100vh;
+  /* height: 100%; */
+  background-color: #a9a9a9;
+  border: 10px solid rgb(255, 255, 255);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Formcontainer {
+  max-width: 700px;
+  width: 100%;
+  background-color: white;
+  flex-wrap: wrap;
+  margin: 10px;
+  padding: 10px;
+}
+.row {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+  /* margin-bottom: px; */
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  flex: 1;
+}
+.full {
+  flex: 100%;
+}
+label {
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+textarea {
+  min-height: 120px;
+  resize: none;
+}
+input,
+select,
+textarea {
+  padding: 12px;
+  border: 1px solid #000;
+  border-radius: 4px;
+  font-size: 15px;
+}
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}
+button {
+  background: red;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+@media (max-width: 480px) {
+  .actions {
+    justify-content: stretch;
+  }
+}
